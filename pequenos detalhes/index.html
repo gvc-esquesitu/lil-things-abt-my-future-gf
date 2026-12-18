@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>até nos menores detalhes</title>
+<meta name="theme-color" content="#2a0a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="sparks" aria-hidden="true"></canvas>
+<div id="progress"></div>
+<nav id="nav" aria-label="capítulos"></nav>
+
+<section id="c1" class="chapter intro" data-title="a surpresa">
+  <p class="hand">oi, minha gata</p>
+  <p class="serif big">fiz uma coisinha pra vc. queria te mostrar algumas coisas q as vezes eu n consigo explicar direito</p>
+  <button id="open" class="btn">abrir ♡</button>
+</section>
+
+<main id="story" hidden>
+<section id="c2" class="chapter" data-title="qualquer momento">
+  <h2 class="hand title">qualquer momento</h2>
+  <div class="lines">
+    <p>sabe q eu tentei pensar qual seria a minha lembrança favorita com vc?</p>
+    <p>e n consegui escolher.</p>
+    <p>pq n é uma só.</p>
+    <p>as vezes é a coisa mais simples do mundo, tipo ficar do seu lado sem fazer nada.</p>
+    <p>e do nada vira um dos melhores momentos do meu dia.</p>
+    <p class="em">qualquer momento do seu lado já é especial, meu bem.</p>
+  </div>
+</section>
+
+<section id="c3" class="chapter" data-title="os detalhes dela">
+  <h2 class="hand title">os detalhes dela</h2>
+  <svg id="constel" viewBox="0 0 400 300" role="img" aria-label="pequenas constelações de pontos dourados"></svg>
+  <p class="serif big center">vc provavelmente nem imagina o quanto eu gosto desses pequenos detalhes seus</p>
+  <p class="small center">(toca nas estrelinhas)</p>
+</section>
+
+<section id="c4" class="chapter" data-title="coisas q eu amo">
+  <h2 class="hand title">coisas q eu amo em vc</h2>
+  <p class="small center">toca num cartão</p>
+  <div id="cards"></div>
+</section>
+
+<section id="c5" class="chapter quiet" data-title="dias quietinhos">
+  <h2 class="hand title">nos dias quietinhos</h2>
+  <p class="serif big reveal">vc n precisa estar sempre bem, meu bem. n precisa ter assunto o tempo inteiro e nem ficar tentando ser alguma coisa. eu gosto de vc sendo vc, em todos os seus jeitinhos</p>
+</section>
+
+<section id="c6" class="chapter letter-sec" data-title="a declaração">
+  <article id="letter" class="paper">
+    <p>meu bem, eu queria q vc soubesse q n precisa estar bem o tempo inteiro, ta? n precisa sempre ter assunto, estar animada ou fingir q ta tudo bem quando n estiver. se quiser ficar quietinha, ficar no seu cantinho ou simplesmente n conversar muito, tudo bem, minha gata. eu n vou gostar menos de vc por isso</p>
+    <p>eu quero ser alguém com quem vc se sinta segura, alguém q te escute, te acolha e te dê carinho até nos dias mais difíceis. n quero q vc sinta q precisa carregar tudo sozinha ou q precisa esconder oq sente de mim</p>
+    <p>eu amo conversar com vc, amo seu sorriso, seu jeitinho e cada detalhezinho seu, mas amo vc até nos dias silenciosos. vc n precisa fazer nada pra merecer meu carinho, meu bem. só de ser vc já eh motivo suficiente</p>
+    <p>queria poder te dar todos os abraços do mundo e fazer seus dias um pouquinho mais leves. quero cuidar de vc, respeitar seu tempo e continuar criando nossas lembranças, mesmo q sejam as coisinhas mais simples</p>
+    <p>eu te amo muito, minha gata. e espero q nunca falte amor, carinho e um lugarzinho seguro pra vc encontrar em mim</p>
+    <p>nunca se esqueça: vc n precisa estar bem pra ser amada por mim. ♡</p>
+    <p class="sign hand">com todo meu amor,<br>seu bem ♡</p>
+  </article>
+</section>
+
+<section id="c7" class="chapter" data-title="nosso próximo momento">
+  <div class="ticket">
+    <h2 class="hand title">posso te pedir uma coisinha?</h2>
+    <p class="serif">queria muito sair com vc, passar um tempinho juntinhos e criar mais uma daquelas lembranças q eu vou guardar com carinho</p>
+    <div class="choices">
+      <button class="btn day" data-k="dom">Domingo ♡</button>
+      <button class="btn day" data-k="seg">Segunda ♡</button>
+    </div>
+    <button class="link" data-k="out">ainda n sei, a gente combina</button>
+    <p id="answer" class="hand" aria-live="polite"></p>
+    <a id="zap" class="btn ghost" target="_blank" rel="noopener" hidden>me avisar no zap</a>
+  </div>
+  <button id="top" class="link">voltar ao início</button>
+</section>
+</main>
+<div id="egg" role="status"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
